@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.pickle
+
+# Virtual env
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Face data & encodings
+data/faces/
+data/encodings/
+
+# IDE
+.vscode/
+.idea/
+
+# Python env
+*.env
+
+# pytest cache
+pytest_cache/
+.cache/
