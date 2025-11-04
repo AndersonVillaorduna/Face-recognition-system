@@ -4,33 +4,46 @@
 
 Proyecto de reconocimiento facial utilizando Python, FastAPI, OpenCV y la librería `face_recognition`.
 
-## 📂 Estructura del Proyecto
-
 📦 Sistema de Reconocimiento Facial
-
-├── 📂 data/
-│   ├── 📂 encodings/
-│   └── 📂 faces/
-├── 📂 db/
-│   ├── 📜 database.py
-│   ├── 📜 init.py
-│   └── 📜 models.py
-├── 📂 Src/
+│
+├── 📂 app/
+│   ├── 📜 main.py
+│   │
 │   ├── 📂 core/
-│   │   ├── 📜 capture.py
-│   │   ├── 📜 encode.py
-│   │   ├── 📜 rc_core.py
-│   │   └── 📜 recognize.py
-│   └── 📂 routers/
-│       ├── 📜 face_schemas.py
-│       ├── 📜 faces_routes.py
-│       └── 📜 routes.py
+│   │   ├── 📜 rc_core.py        # Orquestación del sistema
+│   │   ├── 📜 capture.py        # Captura de rostros y guardado
+│   │   ├── 📜 recognize.py      # Reconocimiento facial
+│   │   └── 📜 utils.py          # Funciones auxiliares
+│   │
+│   ├── 📂 routers/
+│   │   ├── 📜 users_router.py   # Endpoints de usuarios
+│   │   └── 📜 faces_router.py   # Endpoints de rostros
+│   │
+│   ├── 📂 db/
+│   │   ├── 📜 database.py       # Conexión a base de datos
+│   │   └── 📜 models.py         # Modelos ORM
+│   │
+│   ├── 📂 schemas/
+│   │   ├── 📜 user_schema.py
+│   │   └── 📜 face_schema.py
+│   │
+│   └── 📂 logs/
+│       └── 📜 app.log
+│
+├── 📂 data/
+│   ├── 📂 faces/                # Almacenamiento de imágenes
+│   └── 📂 encodings/            # Encodings si se guardan como archivos
+│
 ├── 📂 tests/
 │   ├── 📜 test_recognition.py
-│   └── 📜 test.pipeline.py
+│   └── 📜 test_pipeline.py
+│
+├── 📜 requirements.txt          # Dependencias
+├── 📜 README.md                 # Documentación del proyecto
 ├── 📜 .gitignore
-├── 📜 README.md
-└── 📜 requeriments.txt
+└── 📜 run.py                    # Ejecutar la app
+
+
 
 
 
