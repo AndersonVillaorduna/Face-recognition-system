@@ -7,6 +7,7 @@ Proyecto de reconocimiento facial utilizando Python, FastAPI, OpenCV y la librer
 ## 📂 Estructura del Proyecto
 
 📦 Sistema de Reconocimiento Facial
+
 ├── 📂 data/
 │   ├── 📂 encodings/
 │   └── 📂 faces/
