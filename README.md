@@ -4,45 +4,46 @@
 
 Proyecto de reconocimiento facial utilizando Python, FastAPI, OpenCV y la librería `face_recognition`.
 
+## 📂 Estructura del Proyecto
+
 📦 Sistema de Reconocimiento Facial
 │
 ├── 📂 app/
-│   ├── 📜 main.py
-│   │
-│   ├── 📂 core/
-│   │   ├── 📜 rc_core.py        # Orquestación del sistema
-│   │   ├── 📜 capture.py        # Captura de rostros y guardado
-│   │   ├── 📜 recognize.py      # Reconocimiento facial
-│   │   └── 📜 utils.py          # Funciones auxiliares
-│   │
-│   ├── 📂 routers/
-│   │   ├── 📜 users_router.py   # Endpoints de usuarios
-│   │   └── 📜 faces_router.py   # Endpoints de rostros
-│   │
-│   ├── 📂 db/
-│   │   ├── 📜 database.py       # Conexión a base de datos
-│   │   └── 📜 models.py         # Modelos ORM
-│   │
-│   ├── 📂 schemas/
-│   │   ├── 📜 user_schema.py
-│   │   └── 📜 face_schema.py
-│   │
-│   └── 📂 logs/
-│       └── 📜 app.log
+│ ├── 📜 main.py
+│ │
+│ ├── 📂 core/
+│ │ ├── 📜 rc_core.py # Orquestación del sistema
+│ │ ├── 📜 capture.py # Captura de rostros y guardado
+│ │ ├── 📜 recognize.py # Reconocimiento facial
+│ │ └── 📜 utils.py # Funciones auxiliares
+│ │
+│ ├── 📂 routers/
+│ │ ├── 📜 users_router.py # Endpoints de usuarios
+│ │ └── 📜 faces_router.py # Endpoints de rostros
+│ │
+│ ├── 📂 db/
+│ │ ├── 📜 database.py # Conexión a base de datos
+│ │ └── 📜 models.py # Modelos ORM
+│ │
+│ ├── 📂 schemas/
+│ │ ├── 📜 user_schema.py
+│ │ └── 📜 face_schema.py
+│ │
+│ └── 📂 logs/
+│ └── 📜 app.log
 │
 ├── 📂 data/
-│   ├── 📂 faces/                # Almacenamiento de imágenes
-│   └── 📂 encodings/            # Encodings si se guardan como archivos
+│ ├── 📂 faces/ # Almacenamiento de imágenes
+│ └── 📂 encodings/ # Encodings si se guardan como archivos
 │
 ├── 📂 tests/
-│   ├── 📜 test_recognition.py
-│   └── 📜 test_pipeline.py
+│ ├── 📜 test_recognition.py
+│ └── 📜 test_pipeline.py
 │
-├── 📜 requirements.txt          # Dependencias
-├── 📜 README.md                 # Documentación del proyecto
+├── 📜 requirements.txt # Dependencias
+├── 📜 README.md # Documentación del proyecto
 ├── 📜 .gitignore
-└── 📜 run.py                    # Ejecutar la app
-
+└── 📜 run.py # Ejecutar la app
 
 
 
